@@ -1,11 +1,11 @@
 {
-  "codigo": 49,
-  "nombre": "1.4.0",
-  "archivo": "CapiHome-1.4.0.apk",
+  "codigo": 50,
+  "nombre": "1.4.1",
+  "archivo": "CapiHome-1.4.1.apk",
   "bytes": 16513481,
-  "sha256": "2b4b79a232062f3d5d53614993ce29982a1ffba5da235e394610adf94b1f1520",
+  "sha256": "8fefe5e61df34e8c20ef9dfd4ab0e9425b0d50ce64bd40b4fc7b207bb753d37b",
   "reglas": 0,
   "novedades": [
-    "La aplicación se actualiza desde el menú"
+    "El título de las listas ahora es «CapiListas»"
   ]
 }
