@@ -1,13 +1,12 @@
 {
-  "codigo": 52,
-  "nombre": "1.5.1",
-  "archivo": "CapiHome-1.5.1.apk",
-  "bytes": 16562633,
-  "sha256": "2455feca18cca6e3c224af0d1fe74d6c639d87a8b0ecf40e12ae4b469d49b6a9",
+  "codigo": 53,
+  "nombre": "1.6.0",
+  "archivo": "CapiHome-1.6.0.apk",
+  "bytes": 16595401,
+  "sha256": "1e44c81479769c866773a0a0e5df9e39e316632c05fc666f4a7312e450a9c6b4",
   "reglas": 0,
   "novedades": [
-    "En CapiListas, al tachar la vista se queda donde estaba",
-    "CapiPlanes te avisa antes de cada plan al que vas",
-    "Resumen por la mañana con los planes del día, que puedes apagar"
+    "En la portada de CapiListas, mantén pulsada una nota y arrástrala para moverla.",
+    "Si la sueltas sin moverla, puedes anclarla, cambiarle el color o guardarla. Puedes elegir varias."
   ]
 }
