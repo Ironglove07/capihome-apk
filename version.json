@@ -1,11 +1,13 @@
 {
-  "codigo": 50,
-  "nombre": "1.4.1",
-  "archivo": "CapiHome-1.4.1.apk",
-  "bytes": 16513481,
-  "sha256": "8fefe5e61df34e8c20ef9dfd4ab0e9425b0d50ce64bd40b4fc7b207bb753d37b",
+  "codigo": 51,
+  "nombre": "1.5.0",
+  "archivo": "CapiHome-1.5.0.apk",
+  "bytes": 16562633,
+  "sha256": "1373f69dc766433e4f6bc2eac6d03460636c681c768c8ff0a51d91e5730f7f40",
   "reglas": 0,
   "novedades": [
-    "El título de las listas ahora es «CapiListas»"
+    "CapiPlanes te avisa antes de cada plan al que vas",
+    "Resumen por la mañana con los planes del día, que puedes apagar",
+    "Cambia tus avisos en la campana, en «Avisos de planes»"
   ]
 }
