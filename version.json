@@ -1,12 +1,13 @@
 {
-  "codigo": 55,
-  "nombre": "1.7.1",
-  "archivo": "CapiHome-1.7.1.apk",
+  "codigo": 56,
+  "nombre": "1.8.0",
+  "archivo": "CapiHome-1.8.0.apk",
   "bytes": 16628169,
-  "sha256": "684c70c0b7021461f248337156988c23d15e512d8e9453f4db058c3992ed6a04",
-  "reglas": 54,
+  "sha256": "91ba4afa70a1ba6b931cdedd6b9fee510202d8111085bd00ca6723d17839bc21",
+  "reglas": 56,
   "novedades": [
-    "En el mes, los planes de varios días rodean sus días con su color y su icono",
-    "En la lista, una barra dice cuántos días llevan y cuántos quedan"
+    "Una tarea puede ser de varias personas: tócala y márcalas en «Quién»",
+    "Con que la marque una, queda hecha para todas",
+    "Actualizad todos los móviles de la casa: uno con la versión anterior puede quitar a personas de una tarea"
   ]
 }
