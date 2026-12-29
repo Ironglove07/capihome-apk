@@ -1,14 +1,12 @@
 {
-  "codigo": 54,
-  "nombre": "1.7.0",
-  "archivo": "CapiHome-1.7.0.apk",
+  "codigo": 55,
+  "nombre": "1.7.1",
+  "archivo": "CapiHome-1.7.1.apk",
   "bytes": 16628169,
-  "sha256": "6f800d1032c4f96ca684801cfd9f97069a8236351a979caa2be915c94169306b",
+  "sha256": "684c70c0b7021461f248337156988c23d15e512d8e9453f4db058c3992ed6a04",
   "reglas": 54,
   "novedades": [
-    "Planes de varios días: elige cuándo empiezan y cuándo terminan",
-    "Crea calendarios nuevos, para toda la casa o solo para ti",
-    "Elige el color de cada plan",
-    "Una campana en cada calendario para decidir cuáles te avisan"
+    "En el mes, los planes de varios días rodean sus días con su color y su icono",
+    "En la lista, una barra dice cuántos días llevan y cuántos quedan"
   ]
 }
