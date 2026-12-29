@@ -1,12 +1,14 @@
 {
-  "codigo": 53,
-  "nombre": "1.6.0",
-  "archivo": "CapiHome-1.6.0.apk",
-  "bytes": 16595401,
-  "sha256": "1e44c81479769c866773a0a0e5df9e39e316632c05fc666f4a7312e450a9c6b4",
-  "reglas": 0,
+  "codigo": 54,
+  "nombre": "1.7.0",
+  "archivo": "CapiHome-1.7.0.apk",
+  "bytes": 16628169,
+  "sha256": "6f800d1032c4f96ca684801cfd9f97069a8236351a979caa2be915c94169306b",
+  "reglas": 54,
   "novedades": [
-    "En la portada de CapiListas, mantén pulsada una nota y arrástrala para moverla.",
-    "Si la sueltas sin moverla, puedes anclarla, cambiarle el color o guardarla. Puedes elegir varias."
+    "Planes de varios días: elige cuándo empiezan y cuándo terminan",
+    "Crea calendarios nuevos, para toda la casa o solo para ti",
+    "Elige el color de cada plan",
+    "Una campana en cada calendario para decidir cuáles te avisan"
   ]
 }
